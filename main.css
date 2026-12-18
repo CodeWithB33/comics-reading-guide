@@ -1,0 +1,192 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+
+  background-image:
+    linear-gradient(rgba(10, 14, 23, 0.85), rgba(10, 14, 23, 0.92)),
+    url("img/tt-comic-bg(2).jfif");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+h1,
+h2 {
+  font-family: "Bangers", cursive;
+  letter-spacing: 2px;
+}
+
+.title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 3rem 3rem;
+  color: white;
+  text-align: center;
+}
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 210px);
+  justify-content: center;
+  gap: 1.5rem;
+}
+
+.card {
+  display: flex;
+  justify-content: flex-end; /* Pushes .card-content to the bottom of the poster */
+  align-items: center;
+  flex-direction: column;
+  aspect-ratio: 2 / 3;
+  background-position: top center;
+  background-size: cover;
+  border-radius: 10px;
+  overflow: hidden; /* Clips the image to match the rounded corners */
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.253);
+  transition: transform 0.15s ease;
+}
+.card:hover {
+  transform: translate(-3px, -3px);
+}
+
+.card-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  width: 100%;
+  padding: 1rem 0.75rem;
+  background: rgba(10, 14, 23, 0.85);
+  color: white;
+  text-align: center;
+  font-size: 0.66rem;
+}
+.info-btn {
+  margin-top: 0.4rem;
+  padding: 0.55rem 1.2rem;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #0a0e17; /* Dark text for maximum contrast on yellow */
+  background-color: #facc15; /* Vibrant comic-book gold */
+  border: 2px solid #000000;
+  border-radius: 6px;
+  box-shadow: 3px 3px 0px #000000; /* Hard comic-book shadow */
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.info-btn:hover {
+  background-color: #fde047;
+  transform: translate(-2px, -2px); /* Lifts up slightly on hover */
+  box-shadow: 5px 5px 0px #000000;
+}
+
+.info-btn:active {
+  transform: translate(2px, 2px); /* Presses down when clicked! */
+  box-shadow: 1px 1px 0px #000000;
+}
+
+#dick {
+  background-image:
+    linear-gradient(rgba(92, 95, 102, 0.34), rgba(79, 82, 88, 0.34)),
+    url("img/dick.jpg");
+}
+
+#wally {
+  background-image:
+    linear-gradient(rgba(27, 27, 28, 0.34), rgba(36, 38, 41, 0.34)),
+    url("img/wally.jfif");
+}
+
+#titans {
+  background-image:
+    linear-gradient(rgba(47, 48, 49, 0.34), rgba(44, 45, 47, 0.34)),
+    url("img/titans.jfif");
+}
+
+/* Tablet Screens (under 768px): 2 columns */
+@media (max-width: 768px) {
+  .character-grid {
+    grid-template-columns: repeat(2, 210px);
+  }
+}
+
+/* Mobile Phones (under 500px): 1 centered column */
+@media (max-width: 500px) {
+  .title {
+    padding: 2rem 1rem;
+    text-align: center;
+  }
+
+  .title h1 {
+    font-size: 2.2rem;
+  }
+
+  .character-grid {
+    grid-template-columns: 240px;
+    padding-bottom: 2rem;
+  }
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.75);
+  justify-content: center;
+  align-items: center;
+  padding: 1rem;
+}
+
+.popup.open {
+  display: flex;
+}
+
+.popup-box {
+  position: relative;
+  width: 100%;
+  max-width: 500px;
+  padding: 2rem;
+  background: #0a0e17;
+  color: white;
+  border: 2px solid #facc15;
+  border-radius: 10px;
+  box-shadow: 5px 5px 0px #000000;
+}
+
+.popup-box h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #facc15;
+}
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 32px;
+  height: 32px;
+  font-family: "Bangers", cursive;
+  font-size: 1.2rem;
+  color: #0a0e17;
+  background-color: #facc15;
+  border: 2px solid #000000;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.li{
+   font-family: "Bangers", cursive;
+  letter-spacing: 2px;
+}

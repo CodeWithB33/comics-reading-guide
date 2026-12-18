@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Comic reading guide</title>
+    <!-- Google font links -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Link css file -->
+    <link rel="stylesheet" href="main.css" />
+    <!-- link javascript file -->
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="container">
+      <header class="title">
+        <h1>Comics Reading Guide</h1>
+        <p>Select a hero or team to explore their essential comic runs.</p>
+      </header>
+
+      <section class="character-grid">
+        <article class="card" id="dick">
+          <div class="card-content">
+            <h2>Dick Grayson</h2>
+            <p>Nightwing ● First Robin</p>
+            <button class="info-btn guide-btn" data-hero="dick">
+              Reading Guide
+            </button>
+          </div>
+        </article>
+
+        <article class="card" id="wally">
+          <div class="card-content">
+            <h2>Wally West</h2>
+            <p>The Flash ● Kid Flash</p>
+            <button class="info-btn guide-btn" data-hero="wally">
+              Reading Guide
+            </button>
+          </div>
+        </article>
+
+        <article class="card" id="titans">
+          <div class="card-content">
+            <h2>The Teen Titans</h2>
+            <p>1980s Classic Era • Wolfman &amp; Pérez</p>
+            <button class="info-btn guide-btn" data-hero="titans">
+              Reading Guide
+            </button>
+          </div>
+        </article>
+      </section>
+    </div>
+
+    <div class="popup" id="pop-up">
+      <div class="popup-box">
+        <button class="close-btn" id="closeBtn">X</button>
+        <h2 id="popupTitle"></h2>
+        <ul id="popupText"></ul>
+      </div>
+    </div>
+  </body>
+</html>
